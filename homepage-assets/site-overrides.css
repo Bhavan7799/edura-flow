@@ -422,3 +422,10 @@
     gap: 20px;
   }
 }
+
+.hireus-badge,
+.more-template-badge,
+.buy-template-badge,
+.w-webflow-badge {
+  display: none !important;
+}
